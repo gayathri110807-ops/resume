@@ -1,0 +1,200 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#F3F4F6;
+color:#333;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#66384d;
+position:sticky;
+top:0;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#5d8682;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+background:white;
+}
+
+.hero-text{
+width:55%;
+}
+
+.hero-text h1{
+font-size:50px;
+}
+
+.hero-text span{
+color:#d72194;
+}
+
+.hero-text h2{
+margin:15px 0;
+color:#14B8A6;
+}
+
+.hero-text p{
+line-height:30px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#db929c;
+padding:15px 30px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+.btn:hover{
+background:#1e2e2c;
+}
+
+.hero-image img{
+width:330px;
+height:330px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid #375551;
+}
+
+.about,
+.skills,
+.projects,
+.contact{
+padding:70px 8%;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2{
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+color:#96708f2b;
+}
+
+.skill-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill-box div{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+font-weight:600;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.skill-box div:hover{
+background:#507773;
+color:white;
+transform:translateY(-5px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.project-card h3{
+color:#344165;
+margin-bottom:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px;
+font-size:18px;
+}
+
+footer{
+background:#212635;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text{
+width:100%;
+}
+
+.hero-image img{
+margin-top:40px;
+width:250px;
+height:250px;
+}
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
